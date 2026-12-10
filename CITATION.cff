@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use SeqToolkit, please cite it using the metadata below."
+title: "SeqToolkit: A Lightweight Notebook for DNA and RNA Sequence Analysis"
+type: software
+authors:
+  - family-names: Mazumder
+    given-names: Adhish
+version: 0.1.0
+date-released: 2026-12-10
+repository-code: "https://github.com/AdhishMazumder/SeqToolkit"
